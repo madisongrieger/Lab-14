@@ -1,5 +1,7 @@
 def union(l1,l2):
-  ''' # add to this
+  ''' 
+  list, list -> list
+  takes two lists without duplicates and returns a sorted list 
 
   >>> union([1,2,3,5],[3,4,5])
   [1,2,3,4,5]
