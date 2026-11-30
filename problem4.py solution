@@ -1,0 +1,8 @@
+def adding():
+  a=5
+  def add_one():
+      nonlecal a
+      a+=1
+    add_one()
+    return a
+adding ()
