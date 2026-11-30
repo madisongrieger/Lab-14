@@ -1,0 +1,9 @@
+a=5
+def adder(x):
+  def add(y):
+    nonlocal x
+    x+=y
+    return x
+  return add
+
+adder(2)(3)
