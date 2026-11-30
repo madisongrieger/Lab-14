@@ -23,6 +23,7 @@ s()
 s()
 ```
 
+
 # Problem 2
 Draw the environment diagram for the following code.
 
