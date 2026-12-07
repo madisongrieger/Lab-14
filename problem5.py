@@ -22,4 +22,5 @@ def contains(l1,l2):
   for i in l1:
     if i not in l3:
       return False
+    l3.remove(i)  
   return True
