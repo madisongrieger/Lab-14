@@ -14,7 +14,10 @@ def contains(l1,l2):
   >>> contains([5,6],[1,2,3,4])
   False
   """
+  l3 = []
+  for i in l2:
+    l3.append(i)
   for i in l1:
-    if i not in l2:
+    if i not in l3:
       return False
   return True
